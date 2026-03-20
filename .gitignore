@@ -1,0 +1,5 @@
+.env/
+__pycache__/
+*.pyc
+nodes/__pycache__
+sample.pdf
